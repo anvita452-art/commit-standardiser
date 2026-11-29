@@ -1,5 +1,5 @@
 FILLER = ["the", "a", "an", "i", "we", "was", "were", "is", "to", "in", "of", "and", "that", "this", "also", "so", "my", "where"]
-ACTIONS = ["fix", "fixed", "add", "added", "create", "created", "update", "updated"]
+ACTIONS = ["fix", "fixed", "add", "added", "create", "created", "update", "updated", "wrote"]
 
 def get_type(text):
     if "fix" in text or "bug" in text or "error" in text:
